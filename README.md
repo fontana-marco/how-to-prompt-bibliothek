@@ -1,99 +1,106 @@
-📚 Prompt-Bibliothek mit GitHub
+# 📚 Prompt-Bibliothek mit GitHub
 
-Leitfaden zur Einrichtung, Strukturierung und Versionierung einer Prompt-Bibliothek mit GitHub – einfach erklärt für alle, die ohne technische Vorkenntnisse starten möchten.
+> **Leitfaden zur Einrichtung, Strukturierung und Versionierung einer Prompt-Bibliothek mit GitHub – einfach erklärt für alle, die ohne technische Vorkenntnisse starten möchten.**
 
-⸻
+---
 
-Willkommen
+## 👋 Willkommen
 
 Schön, dass du da bist!
 
 Dieses Repository hilft dir dabei, eine eigene Prompt-Bibliothek mit GitHub aufzubauen und zu verwalten.
 
-Dabei betrachten wir GitHub nicht als Werkzeug für Softwareentwickler, sondern als zentrale Plattform, auf der du KI-Prompts strukturiert speichern, gemeinsam weiterentwickeln und Änderungen jederzeit nachvollziehen kannst.
+GitHub wird hier **nicht als Entwicklerwerkzeug**, sondern als zentrale Plattform für die gemeinsame Verwaltung, Versionierung und Weiterentwicklung von KI-Prompts betrachtet.
 
-Alle Inhalte sind Schritt für Schritt aufgebaut und leicht verständlich erklärt – Programmierkenntnisse brauchst du dafür nicht.
+---
 
-⸻
+# 🧭 Navigation
 
-📖 Inhaltsverzeichnis
+## 🚀 Einstieg
 
-Einstieg
+| Dokument | Beschreibung |
+|----------|--------------|
+| 📄 **[How-To – Prompt-Bibliothek mit GitHub](./docs/how-to-prompt-bibliothek.md)** | Schritt-für-Schritt-Anleitung von der Kontoerstellung bis zur Versionierung |
 
-* 📄 How-To – Prompt-Bibliothek mit GitHub
+---
 
-⸻
+## 📚 Geplante Inhalte
 
-Geplante Erweiterungen
+- 📄 Struktur einer Prompt-Bibliothek
+- 📄 Prompt-Vorlagen
+- 📄 Best Practices
+- 📄 Freigabe- und Reviewprozess
+- 📄 Versionierung von Prompts
+- 📄 Rollen und Verantwortlichkeiten
+- 📄 FAQ
 
-Diese Dokumente können nach und nach ergänzt werden:
+---
 
-* 📄 Struktur einer Prompt-Bibliothek
-* 📄 Prompt-Vorlagen
-* 📄 Best Practices
-* 📄 Freigabe- und Reviewprozess
-* 📄 Versionierung von Prompts
-* 📄 Rollen und Verantwortlichkeiten
-* 📄 FAQ
-
-⸻
-
-🎯 Was du in diesem Repository lernst
+# 🎯 Ziel dieses Repositories
 
 Nach der Bearbeitung der Anleitungen kannst du:
 
-* den Nutzen einer Prompt-Bibliothek verstehen,
-* eine übersichtliche Ordnerstruktur aufbauen,
-* ein GitHub-Konto erstellen,
-* ein eigenes Repository anlegen,
-* Prompts sinnvoll dokumentieren,
-* Änderungen versionieren und nachvollziehen,
-* gemeinsam mit anderen an einer Prompt-Bibliothek arbeiten.
+- den Nutzen einer Prompt-Bibliothek verstehen,
+- GitHub ohne Programmierkenntnisse nutzen,
+- eine strukturierte Prompt-Bibliothek aufbauen,
+- Änderungen nachvollziehbar dokumentieren,
+- gemeinsam mit anderen an Prompts arbeiten.
 
-⸻
+---
 
-👥 Für wen ist dieses Repository gedacht?
+# 👥 Zielgruppe
 
-Dieses Repository richtet sich an alle, die KI im Unternehmen sinnvoll einsetzen möchten – unabhängig von ihren technischen Vorkenntnissen.
+Dieses Repository richtet sich an:
 
-Zum Beispiel an:
+- Mitarbeitende
+- Fachabteilungen
+- KI-Beauftragte
+- Projektleitungen
+- Führungskräfte
+- alle, die KI strukturiert im Unternehmen einsetzen möchten.
 
-* Mitarbeitende
-* Fachabteilungen
-* KI-Beauftragte
-* Projektleitungen
-* Führungskräfte
+---
 
-⸻
+# 📂 Empfohlene Repository-Struktur
 
-🚀 Das Ziel
+```text
+ki-prompt-bibliothek/
+│
+├── README.md
+├── docs/
+│   ├── how-to-prompt-bibliothek.md
+│   ├── best-practices.md
+│   ├── versionierung.md
+│   ├── prompt-vorlage.md
+│   └── faq.md
+│
+├── templates/
+│   └── prompt-template.md
+│
+└── beispiele/
+    ├── marketing.md
+    ├── personal.md
+    └── entwicklung.md
+```
 
-Eine gut strukturierte Prompt-Bibliothek hilft dir dabei,
+---
 
-* Wissen dauerhaft zu sichern,
-* Prompts zentral bereitzustellen,
-* Änderungen nachvollziehbar festzuhalten,
-* Doppelarbeit zu vermeiden und
-* die Qualität deiner KI-Anwendungen kontinuierlich zu verbessern.
+# 🤝 Mitwirken
 
-⸻
+Verbesserungsvorschläge und neue Ideen sind jederzeit willkommen.
 
-🤝 Mitmachen
+Eine gute Prompt-Bibliothek lebt vom gemeinsamen Wissensaustausch und der kontinuierlichen Weiterentwicklung.
 
-Du hast eine Idee, einen Verbesserungsvorschlag oder einen hilfreichen Prompt?
+---
 
-Dann bring ihn gerne ein. Eine gute Prompt-Bibliothek lebt davon, dass viele Menschen ihr Wissen teilen und gemeinsam weiterentwickeln.
+# 👤 Autor
 
-⸻
-
-👤 Autor
-
-Marco Fontana
+**Marco Fontana**
 
 KI-Berater · KI-Manager · KI-Auditor
 
-⸻
+---
 
-📄 Lizenz
+# 📄 Lizenz
 
-Dieses Repository darf für Schulungs-, Dokumentations- und Wissensmanagementzwecke genutzt und weiterentwickelt werden.
+Dieses Repository darf für Schulungs-, Dokumentations- und Wissensmanagementzwecke genutzt und innerhalb des Unternehmens weiterentwickelt werden.
