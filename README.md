@@ -97,7 +97,7 @@ Eine gute Prompt-Bibliothek lebt vom gemeinsamen Wissensaustausch und der kontin
 
 **Marco Fontana**
 
-KI-Berater · KI-Manager · KI-Auditor
+Quality Assurance - Software Development 
 
 ---
 
