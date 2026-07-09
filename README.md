@@ -20,7 +20,7 @@ GitHub wird hier **nicht als Entwicklerwerkzeug**, sondern als zentrale Plattfor
 
 | Dokument | Beschreibung |
 |----------|--------------|
-| 📄 **[How-To – Prompt-Bibliothek mit GitHub](./docs/how-to-prompt-bibliothek.md)** | Schritt-für-Schritt-Anleitung von der Kontoerstellung bis zur Versionierung |
+| 📄 **[How-To – Prompt-Bibliothek mit GitHub](./how-to-prompt-bibliothek.md)** | Schritt-für-Schritt-Anleitung von der Kontoerstellung bis zur Versionierung |
 
 ---
 
